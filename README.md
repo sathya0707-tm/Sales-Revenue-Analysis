@@ -33,5 +33,3 @@ This project focuses on analyzing sales, revenue, profit, and product performanc
 ## Dashboard Preview
 Add your dashboard screenshot here.
 
-## Author
-Your Name
