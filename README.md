@@ -27,9 +27,5 @@ This project focuses on analyzing sales, revenue, profit, and product performanc
 - Understand monthly revenue and profit trends.
 - Support data-driven business decisions.
 
-## Project Files
-- Sales-Revenue-Analysis.pbix – Power BI dashboard.
 
-## Dashboard Preview
-Add your dashboard screenshot here.
 
